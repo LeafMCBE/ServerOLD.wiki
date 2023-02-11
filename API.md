@@ -9,8 +9,10 @@ server.events.on('event', (args) => {
 
 ## On Player Join
 Name: playerJoin
+
 Arguments: (player: `[https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js](Player)`)
 
 ## On Player Leave
 Name: playerLeft
+
 Arguments: (player: `[https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js](Player)`)
