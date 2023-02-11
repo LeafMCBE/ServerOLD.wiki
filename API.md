@@ -38,39 +38,45 @@ class Example extends Base {
 export default Example;
 ```
 
-## [PluginOptions](https://github.com/hvlxh/LeafMCBE/blob/master/src/base/BasePlugin.d.ts)
+## [Plugin Options](https://github.com/hvlxh/LeafMCBE/blob/master/src/base/BasePlugin.d.ts)
 - name: string;
 - version: [number, number, number];
 - srvVersion: [number, number, number];
 
-## On Plugin Enable
+## [Plugin Events](https://github.com/hvlxh/LeafMCBE/blob/master/src/base/BasePlugin.d.ts)
+
+### On Plugin Enable
 - Name: onEnable
 - Arguments: ()
 
-## On Plugin Disable
+### On Plugin Disable
 - Name: onDisable
 - Arguments: ()
 
-## On Player Pre-Join
+### On Player Pre-Join
 - Name: onPlayerPreJoin
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
-## On Player Join
+### On Player Join
 - Name: onPlayerJoin
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
-## On Player Leave
+### On Player Leave
 - Name: onPlayerLeave
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
-## On Player Having All Rps
+### On Player Having All Rps
 - Name: onPlayerHavingAllRps
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
-## On Player Refused Rps
+### On Player Refused Rps
 - Name: onPlayerRefusedRps
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
-## On Player Installed Rps
+### On Player Installed Rps
 - Name: onPlayerInstalledRps
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
+
+## [Plugin API](https://github.com/hvlxh/LeafMCBE/blob/master/src/plugins/API.d.ts)
+1. getServer: [Server](https://github.com/hvlxh/LeafMCBE/blob/master/src/Server.d.ts)
+2. getLogger: [Logger](https://github.com/hvlxh/LeafMCBE/blob/master/src/console/Logger.d.ts)
