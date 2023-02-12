@@ -78,7 +78,7 @@ export default Example;
 - Arguments: (player: [Player](https://github.com/hvlxh/LeafMCBE/blob/master/src/api/Player.js))
 
 ## Plugin Command
-# Usage
+### Usage
 Importing the Command file, `import Command from "../../../src/plugins/Command.js";`
 ```js
 on enable function...
